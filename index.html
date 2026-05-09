@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Indie AI tool builder. Small focused tools that solve one problem well.">
+<title>Your Name — AI Tool Builder</title>
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+  
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background: #0a0a0a;
+    color: #e8e8e8;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .container {
+    max-width: 720px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 80px 24px 40px;
+    flex: 1;
+  }
+  
+  header { margin-bottom: 64px; }
+  
+  h1 {
+    font-size: 32px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+    color: #ffffff;
+  }
+  
+  .tagline {
+    font-size: 17px;
+    color: #888;
+  }
+  
+  .section-label {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    color: #555;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+  
+  .tools {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-bottom: 64px;
+  }
+  
+  .tool-card {
+    background: #131313;
+    border: 1px solid #1f1f1f;
+    border-radius: 10px;
+    padding: 24px;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  
+  .tool-card:hover {
+    border-color: #333;
+    transform: translateY(-1px);
+  }
+  
+  .tool-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 8px;
+  }
+  
+  .tool-desc {
+    font-size: 15px;
+    color: #999;
+    margin-bottom: 20px;
+  }
+  
+  .tool-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  
+  .try-btn {
+    display: inline-block;
+    background: #ffffff;
+    color: #0a0a0a;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: background 0.15s ease;
+  }
+  
+  .try-btn:hover { background: #d4d4d4; }
+  
+  .stack-tag {
+    font-size: 12px;
+    color: #666;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    background: #1a1a1a;
+    padding: 4px 10px;
+    border-radius: 4px;
+    border: 1px solid #222;
+  }
+  
+  footer {
+    border-top: 1px solid #1a1a1a;
+    padding: 24px;
+    margin-top: auto;
+  }
+  
+  .footer-inner {
+    max-width: 720px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  
+  .footer-links { display: flex; gap: 20px; }
+  
+  .footer-links a {
+    color: #777;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.15s ease;
+  }
+  
+  .footer-links a:hover { color: #ffffff; }
+  
+  .copyright { font-size: 13px; color: #555; }
+  
+  @media (max-width: 600px) {
+    .container { padding: 56px 20px 32px; }
+    h1 { font-size: 26px; }
+    .tagline { font-size: 16px; }
+    header { margin-bottom: 48px; }
+    .tools { margin-bottom: 48px; }
+    .tool-card { padding: 20px; }
+    .footer-inner { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Your Name</h1>
+      <p class="tagline">I build small AI tools that solve one problem well.</p>
+    </header>
+
+    <main>
+      <p class="section-label">Tools</p>
+      <div class="tools">
+        
+        <article class="tool-card">
+          <h2 class="tool-name">Sentence Enhancer</h2>
+          <p class="tool-desc">Rewrites any sentence in 5 different tones. Fast, clean, no fluff.</p>
+          <div class="tool-footer">
+            <a href="REPLACE_WITH_SENTENCE_ENHANCER_URL" class="try-btn" target="_blank" rel="noopener">Try it</a>
+            <span class="stack-tag">Groq + HTML</span>
+          </div>
+        </article>
+
+        <article class="tool-card">
+          <h2 class="tool-name">Cold Email Generator</h2>
+          <p class="tool-desc">Generates two cold email variants from a one-line goal. Built for outreach.</p>
+          <div class="tool-footer">
+            <a href="REPLACE_WITH_COLD_EMAIL_URL" class="try-btn" target="_blank" rel="noopener">Try it</a>
+            <span class="stack-tag">Groq + HTML</span>
+          </div>
+        </article>
+
+      </div>
+    </main>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="copyright">Built solo. Shipped fast.</span>
+      <div class="footer-links">
+        <a href="https://twitter.com/YOUR_HANDLE" target="_blank" rel="noopener">Twitter</a>
+        <a href="https://github.com/YOUR_USERNAME" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
